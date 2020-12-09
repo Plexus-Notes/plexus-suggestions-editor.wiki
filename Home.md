@@ -1,1 +1,1 @@
-Welcome to the plexus-suggestions-editor wiki! This is experimental for now.
+Welcome to the plexus-suggestions-editor wiki! We are experimenting with this wiki feature for the time-being.
